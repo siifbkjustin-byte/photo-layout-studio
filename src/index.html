@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' pls:; img-src 'self' pls: data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' pls:">
+<title>Photo Layout Studio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="i-photos" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-5 4 4 3-3 4 4"/></symbol>
+    <symbol id="i-layouts" viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="16" rx="1"/><rect x="13" y="4" width="8" height="7" rx="1"/><rect x="13" y="13" width="8" height="7" rx="1"/></symbol>
+    <symbol id="i-bg" viewBox="0 0 24 24"><path d="M12 3c3 4.5 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 3-6.5 6-11z"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 8h8M12 8v9"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/></symbol>
+    <symbol id="i-page" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="1.5"/><path d="M4 9h16M8 13h3M8 16h6"/></symbol>
+    <symbol id="i-stk" viewBox="0 0 24 24"><path d="M12 20c-4.5-3-8-6-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-3.5 7-8 10z"/><path d="M12 9v11M12 14l-3-2M12 16l3-2.5"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5v.7"/><circle cx="12" cy="17" r=".6"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7L4 12l5 5"/><path d="M4 12h10a6 6 0 0 1 0 12h-2" transform="translate(0 -6)"/></symbol>
+    <symbol id="i-redo" viewBox="0 0 24 24"><path d="M15 7l5 5-5 5"/><path d="M20 12H10a6 6 0 0 0 0 12h2" transform="translate(0 -6)"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></symbol>
+    <symbol id="i-saveas" viewBox="0 0 24 24"><path d="M5 4h11l3 3v5"/><path d="M5 4v16h7"/><path d="M8 4v5h7V4"/><path d="M14.5 20.5l1-3.5 5-5 2.5 2.5-5 5z"/></symbol>
+    <symbol id="i-open" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v1H3z"/><path d="M3 10h18l-2 9H5z"/></symbol>
+    <symbol id="i-new" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M12 11v6M9 14h6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></symbol>
+    <symbol id="i-flip" viewBox="0 0 24 24"><path d="M12 3v18M8 7L3 12l5 5V7zM16 7l5 5-5 5V7z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+    <symbol id="i-front" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="1"/><path d="M15 9V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h4"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7L20 8"/><path d="M20 3v5h-5"/></symbol>
+  </defs>
+</svg>
+
+<header id="topbar">
+  <div class="brand"><span class="logo-mark"></span><span>Photo Layout Studio</span></div>
+  <div class="proj">
+    <input id="projName" spellcheck="false" title="Project name">
+    <button class="link" id="sizeLabel" title="Change page size"></button>
+  </div>
+  <div class="tools">
+    <button class="tb" id="btnNew" title="New project"><svg><use href="#i-new"/></svg><span>New</span></button>
+    <button class="tb" id="btnOpen" title="Open project (Ctrl+O)"><svg><use href="#i-open"/></svg><span>Open</span></button>
+    <button class="tb" id="btnSave" title="Save project (Ctrl+S)"><svg><use href="#i-save"/></svg><span>Save</span></button>
+    <button class="tb" id="btnSaveAs" title="Save a copy under a new name (Ctrl+Shift+S)"><svg><use href="#i-saveas"/></svg><span>Save As</span></button>
+    <span class="sep"></span>
+    <button class="tb" id="btnUndo" title="Undo (Ctrl+Z)"><svg><use href="#i-undo"/></svg><span>Undo</span></button>
+    <button class="tb" id="btnRedo" title="Redo (Ctrl+Y)"><svg><use href="#i-redo"/></svg><span>Redo</span></button>
+    <span class="sep"></span>
+    <div class="zoom">
+      <button id="zoomOut" title="Zoom out">−</button>
+      <span id="zoomLabel">Fit</span>
+      <button id="zoomIn" title="Zoom in">+</button>
+    </div>
+    <span class="sep"></span>
+    <label class="toggle" title="Move and resize photo spots, add new spots"><input type="checkbox" id="advToggle"><span class="sw"></span><span>Advanced Edit</span></label>
+    <label class="toggle" title="Show the trim/safe area guide"><input type="checkbox" id="guideToggle"><span class="sw"></span><span>Guides</span></label>
+  </div>
+  <div class="right">
+    <button class="btn ghost" id="btnPreview"><svg><use href="#i-eye"/></svg>Preview</button>
+    <button class="btn primary" id="btnExport">Export</button>
+  </div>
+</header>
+
+<div id="main">
+  <nav id="rail">
+    <button data-tab="photos" class="active"><svg><use href="#i-photos"/></svg><span>Photos</span></button>
+    <button data-tab="layouts"><svg><use href="#i-layouts"/></svg><span>Layouts</span></button>
+    <button data-tab="backgrounds"><svg><use href="#i-bg"/></svg><span>Backgrounds</span></button>
+    <button data-tab="stickers"><svg><use href="#i-stk"/></svg><span>Stickers</span></button>
+    <button data-tab="text"><svg><use href="#i-text"/></svg><span>Text</span></button>
+    <button data-tab="events"><svg><use href="#i-cal"/></svg><span>Events</span></button>
+    <button data-tab="page"><svg><use href="#i-page"/></svg><span>Page</span></button>
+    <div class="grow"></div>
+    <button data-action="help"><svg><use href="#i-help"/></svg><span>Help</span></button>
+  </nav>
+
+  <aside id="panel">
+    <!-- PHOTOS -->
+    <section class="tab" data-tab="photos">
+      <div class="panel-head"><h2>Photos</h2></div>
+      <div class="row gap">
+        <button class="btn primary wide" id="btnOpenFolder"><svg><use href="#i-folder"/></svg>Open Folder</button>
+        <button class="btn ghost" id="btnAddPhotos"><svg><use href="#i-plus"/></svg>Add Photos</button>
+      </div>
+      <button class="btn ghost small" id="btnImportZip" style="width:100%;justify-content:center;margin-top:8px" title="Unpacks a zip of photos, for example an album saved with Download all in Google Photos, and adds it to the library"><svg><use href="#i-folder"/></svg>Import photo zip…</button>
+      <label class="check small"><input type="checkbox" id="chkRecursive" checked> Include subfolders</label>
+      <div id="folderChips" class="chips"></div>
+      <div class="dock" id="libDock">
+      <div class="row gap lib-tools">
+        <select id="libSort" title="Sort">
+          <option value="taken-desc">Newest first</option>
+          <option value="taken-asc">Oldest first</option>
+          <option value="name">File name</option>
+        </select>
+        <select id="libFilter" title="Filter">
+          <option value="all">All photos</option>
+          <option value="unused">Not used yet</option>
+          <option value="used">Used</option>
+        </select>
+      </div>
+      <div class="row space lib-count"><span id="libCount">No photos yet</span><span class="row gap"><button class="link" id="btnClearSel" hidden>Clear selection</button><input type="range" id="thumbSize" min="70" max="200" value="104" title="Thumbnail size"></span></div>
+      <div class="row gap">
+        <button class="btn ghost small wide" id="btnFillSel" title="Put the selected photos into this page's empty spots">Fill page with selected</button>
+        <button class="btn ghost small wide" id="btnAutofill" title="Fill this page's empty spots with the next unused photos">Autofill page</button>
+      </div>
+      </div>
+      <div id="libGrid" class="lib-grid"></div>
+      <div id="libEmpty" class="empty-note">
+        <p>Open a folder of photos to get started. A Google Takeout export or any folder you've downloaded works fine.</p>
+        <p class="muted">Drag photos onto the page, or double-click a photo to drop it in the next empty spot.</p>
+      </div>
+    </section>
+
+    <!-- LAYOUTS -->
+    <section class="tab" data-tab="layouts" hidden>
+      <div class="panel-head"><h2>Layouts</h2></div>
+      <div class="chips filter" id="layoutChips"></div>
+      <div class="gen-box">
+        <div class="row space"><strong>Mosaic</strong><span class="muted small">random collage, like a cover</span></div>
+        <div class="row gap">
+          <label class="small">Photos <input type="number" id="mosaicCount" min="2" max="60" value="12"></label>
+          <button class="btn ghost small" id="btnMosaic"><svg><use href="#i-shuffle"/></svg>Shuffle mosaic</button>
+        </div>
+        <div class="row space" style="margin-top:10px"><strong>Smart fit</strong><span class="muted small">rows sized to each photo, no cropping</span></div>
+        <button class="btn ghost small wide" id="btnSmartFit">Smart fit this page's photos</button>
+      </div>
+      <div id="layoutGrid" class="layout-grid"></div>
+      <div id="layoutGridNote" class="empty-note" hidden><p>This is a calendar date page, so photo layouts don't apply here.</p><p class="muted">Click a date on the page to add events or a photo, or drag a photo from the library onto a date. Colors, fonts and holidays are in the Page panel.</p></div>
+    </section>
+
+    <!-- BACKGROUNDS -->
+    <section class="tab" data-tab="backgrounds" hidden>
+      <div class="panel-head"><h2>Backgrounds</h2></div>
+      <div class="row gap">
+        <button class="btn ghost small wide" id="btnBgAll">Use on all pages</button>
+        <button class="btn ghost small wide" id="btnBgImage">Use my own image…</button>
+      </div>
+      <button class="btn ghost small" id="btnBgImport" style="width:100%;justify-content:center" title="Add backgrounds to this picker: JPG, PNG, WebP, SVG or a zip art pack">Import backgrounds…</button>
+      <div class="flipbox">
+        <div class="row space"><strong>Flip this page's background</strong></div>
+        <div class="row gap">
+          <button class="btn ghost small" id="btnFlipV" title="Turn the background upside down, for the bottom half of a calendar">Upside down</button>
+          <button class="btn ghost small" id="btnFlipH">Mirror</button>
+          <label class="check small" style="margin-left:auto"><input type="checkbox" id="chkShowFlipped"> Show flipped</label>
+        </div>
+        <p class="muted small">Upside-down versions match the bottom half of a wall calendar, so a wash at the top of the photo page meets the same wash on the date page.</p>
+        <button class="btn ghost small wide" id="btnBgExport">Save background images…</button>
+      </div>
+      <h3>Solid colors</h3>
+      <div class="swatches" id="swatches"></div>
+      <div id="bgCats"></div>
+    </section>
+
+    <!-- STICKERS -->
+    <section class="tab" data-tab="stickers" hidden>
+      <div class="panel-head"><h2>Stickers</h2><div class="row gap"><button class="btn ghost small" id="btnStkImport" title="Add your own stickers: PNG, WebP, SVG, JPG or a zip art pack">Import…</button><button class="btn ghost small" id="btnStkClear" title="Remove every sticker from this page">Clear page</button></div></div>
+      <p class="muted small">Naturalist sketches of birds, plants, moths, butterflies and seasonal pieces. Click one to drop it on the page, or drag it where you want it. <b>Stamp</b> in the bar above the page recolors one in a single ink color.</p>
+      <div class="dock" id="stkDock">
+        <input id="stkSearch" type="search" placeholder="Search stickers, like chickadee or birch" autocomplete="off">
+        <div class="chips filter" id="stkCats"></div>
+      </div>
+      <div class="stk-grid" id="stkGrid"></div>
+    </section>
+
+    <!-- TEXT -->
+    <section class="tab" data-tab="text" hidden>
+      <div class="panel-head"><h2>Text</h2></div>
+      <div class="row gap">
+        <button class="btn primary wide" id="btnAddText"><svg><use href="#i-plus"/></svg>Add text box</button>
+        <button class="btn ghost" id="btnAddTitle" title="Add the page name as a title">Add title</button>
+      </div>
+      <div id="textEditor" hidden>
+        <textarea id="txtContent" rows="3" placeholder="Type your caption"></textarea>
+        <label>Font
+          <select id="txtFont"></select>
+        </label>
+        <div class="row gap">
+          <label class="grow">Size <input type="number" id="txtSize" min="6" max="400" value="36"></label>
+          <label>Color <input type="color" id="txtColor" value="#222222"></label>
+        </div>
+        <div class="row gap seg">
+          <button id="txtBold" class="segbtn" title="Bold"><b>B</b></button>
+          <button id="txtItalic" class="segbtn" title="Italic"><i>I</i></button>
+          <span class="sep"></span>
+          <button data-align="left" class="segbtn alignbtn" title="Align left">⟸</button>
+          <button data-align="center" class="segbtn alignbtn" title="Center">≡</button>
+          <button data-align="right" class="segbtn alignbtn" title="Align right">⟹</button>
+        </div>
+        <label>Letter spacing <input type="range" id="txtLetter" min="-5" max="60" value="0"></label>
+        <label class="check"><input type="checkbox" id="txtShadow"> Soft shadow</label>
+        <div class="row gap">
+          <label class="check grow"><input type="checkbox" id="txtBgOn"> Background box</label>
+          <input type="color" id="txtBg" value="#ffffff">
+        </div>
+        <button class="btn danger small" id="btnDelText"><svg><use href="#i-trash"/></svg>Delete text box</button>
+      </div>
+      <p class="muted small" id="textHint">Select a text box on the page to edit it. Drag it to move, and drag the corner to resize.</p>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="tab" data-tab="events" hidden>
+      <div class="panel-head"><h2>Events</h2></div>
+      <p class="muted small">Choose which dates print on this project's calendar date pages.</p>
+      <h3>Your calendar sets</h3>
+      <p class="muted small">Saved in the app, so a set like "Smith Family" can go on any calendar. Tick the sets to include on this calendar.</p>
+      <div id="setList"></div>
+      <div class="row gap">
+        <button class="btn ghost small wide" id="btnNewSet"><svg><use href="#i-plus"/></svg>New set</button>
+        <button class="btn ghost small wide" id="btnImportSet">Import CSV as a set…</button>
+      </div>
+      <label class="check small"><input type="checkbox" id="chkSetColors"> Color each set's events in its own color</label>
+      <h3>Built-in dates</h3>
+      <p class="muted small">Tick a group to include it. Open a group to turn single dates on or off.</p>
+      <div id="groupList"></div>
+      <label class="check small"><input type="checkbox" id="chkMoonSym"> Show moon symbols (● ◐ ○ ◑)</label>
+    </section>
+
+    <!-- PAGE -->
+    <section class="tab" data-tab="page" hidden>
+      <div class="panel-head"><h2>Page</h2></div>
+      <h3>Page size <span class="muted small">(all pages)</span></h3>
+      <select id="sizePreset"></select>
+      <div class="row gap">
+        <label class="grow">Width (in) <input type="number" id="sizeW" step="0.125" min="2" max="40"></label>
+        <label class="grow">Height (in) <input type="number" id="sizeH" step="0.125" min="2" max="40"></label>
+      </div>
+      <label>Export resolution
+        <select id="dpiSel"><option value="200">200 dpi</option><option value="300" selected>300 dpi (print)</option><option value="400">400 dpi</option></select>
+      </label>
+      <p class="muted small" id="pxInfo"></p>
+
+      <div id="styleSection">
+      <h3>Spacing and style <span class="muted small">(this page)</span></h3>
+      <label>Outer margin <output id="oMargin"></output><input type="range" id="stMargin" min="0" max="1.5" step="0.0625"></label>
+      <label>Space between photos <output id="oGutter"></output><input type="range" id="stGutter" min="0" max="0.75" step="0.03125"></label>
+      <label>Photo border <output id="oBorder"></output><input type="range" id="stBorder" min="0" max="0.4" step="0.015625"></label>
+      <div class="row gap"><label class="grow">Border color</label><input type="color" id="stBorderColor" value="#ffffff"></div>
+      <label>Rounded corners <output id="oRadius"></output><input type="range" id="stRadius" min="0" max="0.6" step="0.03125"></label>
+      <label class="check"><input type="checkbox" id="stShadow"> Drop shadow on photos</label>
+      <button class="btn ghost small wide" id="btnStyleAll">Apply this spacing and style to all pages</button>
+      </div>
+      <div id="calSettings" hidden>
+        <h3>Calendar date page</h3>
+        <div class="row gap">
+          <label class="grow">Month <select id="calMonth"></select></label>
+          <label style="width:90px">Year <input id="calYear" type="number" min="1900" max="2200"></label>
+        </div>
+        <label>Week starts on <select id="calWeek"><option value="0">Sunday</option><option value="1">Monday</option></select></label>
+        <label class="check"><input type="checkbox" id="calHol"> Show built-in dates on this page (holidays, moon and so on; pick them under Events)</label>
+        <label class="check"><input type="checkbox" id="calMini"> Mini calendars for last and next month</label>
+        <label class="check"><input type="checkbox" id="calLines"> Outline the date boxes</label>
+        <label>Font <select id="calFont"></select></label>
+        <div class="row gap wrap cal-colors">
+          <label>Title <input type="color" id="calHead"></label>
+          <label>Dates <input type="color" id="calNum"></label>
+          <label>Events <input type="color" id="calEv"></label>
+          <label>Boxes <input type="color" id="calCell"></label>
+        </div>
+        <label>Box opacity <input type="range" id="calAlpha" min="0" max="1" step="0.05"></label>
+        <button class="btn ghost small wide" id="btnEvents">Events and calendar sets…</button>
+        <button class="btn ghost small wide" id="btnCalAll">Use these colors and font on all date pages</button>
+        <p class="muted small">Click any date on the page to give it its own look (date text, font, size, colors and opacity).</p>
+        <button class="btn ghost small wide" id="btnCalClearDays">Clear date-by-date looks on this page</button>
+      </div>
+
+
+      <h3>This page</h3>
+      <label>Page name <input id="pageName"></label>
+      <div class="row gap wrap">
+        <button class="btn ghost small" id="btnAddPage"><svg><use href="#i-plus"/></svg>Add page</button>
+        <button class="btn ghost small" id="btnDupPage"><svg><use href="#i-copy"/></svg>Duplicate</button>
+        <button class="btn ghost small" id="btnAddGrid" title="Add a month grid page with dates after this page">+ Date page</button>
+        <button class="btn ghost small" id="btnMoveLeft"><svg><use href="#i-left"/></svg></button>
+        <button class="btn ghost small" id="btnMoveRight"><svg><use href="#i-right"/></svg></button>
+        <button class="btn danger small" id="btnDelPage"><svg><use href="#i-trash"/></svg>Delete</button>
+      </div>
+      <h3>Guides</h3>
+      <div class="row gap"><label class="grow">Safe margin (in) <input type="number" id="bleedIn" step="0.0625" min="0" max="1"></label><label class="grow">Spiral edge (in) <input type="number" id="spiralIn" step="0.0625" min="0" max="1.5"></label></div>
+      <p class="muted small">Turn on Guides in the top bar to see the safe line. Keep faces, text and the date grid inside it: the shop trims a hair off every edge, and on a calendar the spiral punches through the wider band (the top of date pages and the cover, the bottom of photo pages). Bleed is set when you export.</p>
+    </section>
+  </aside>
+
+  <section id="workspace">
+    <div id="pageTabs"></div>
+    <div id="photoTools" class="photo-tools" style="visibility:hidden"></div>
+    <div id="stageWrap">
+      <button class="nav-arrow left" id="prevPage" title="Previous page"><svg><use href="#i-left"/></svg></button>
+      <div id="stageScroll">
+        <div id="stage">
+          <canvas id="pageCanvas"></canvas>
+          <div id="overlay"></div>
+        </div>
+      </div>
+      <button class="nav-arrow right" id="nextPage" title="Next page"><svg><use href="#i-right"/></svg></button>
+    </div>
+    <div id="hintBar" class="hint-bar"></div>
+    <div id="storyboard">
+      <div id="storyStrip"></div>
+      <button class="add-page" id="btnAddPage2" title="Add page"><svg><use href="#i-plus"/></svg></button>
+    </div>
+  </section>
+</div>
+
+<div id="modalBack" hidden><div id="modal" role="dialog"></div></div>
+<div id="previewBack" hidden>
+  <div class="pv-mode" id="pvMode"><button data-m="pages" class="on">Single pages</button><button data-m="months">Whole months</button></div>
+  <canvas id="previewCanvas"></canvas>
+  <button class="pv-close" id="pvClose"><svg><use href="#i-x"/></svg></button>
+  <button class="pv-nav left" id="pvPrev"><svg><use href="#i-left"/></svg></button>
+  <button class="pv-nav right" id="pvNext"><svg><use href="#i-right"/></svg></button>
+  <div class="pv-label" id="pvLabel"></div>
+</div>
+<div id="dragGhost" hidden></div>
+<div id="toast" hidden></div>
+
+<script src="layouts.js"></script>
+<script src="render.js"></script>
+<script src="calendar.js"></script>
+<script src="editor.js"></script>
+<script src="packers.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

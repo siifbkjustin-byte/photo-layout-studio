@@ -1,0 +1,690 @@
+[
+ {
+  "id": "sky-blue-wash",
+  "name": "Sky Blue Wash",
+  "category": "Pastel Washes",
+  "file": "00-sky-blue-wash.jpg",
+  "thumb": "thumbs/00-sky-blue-wash.jpg",
+  "swatch": "#cfe4f4"
+ },
+ {
+  "id": "lavender-wash",
+  "name": "Lavender Wash",
+  "category": "Pastel Washes",
+  "file": "01-lavender-wash.jpg",
+  "thumb": "thumbs/01-lavender-wash.jpg",
+  "swatch": "#ddd2ef"
+ },
+ {
+  "id": "mint-wash",
+  "name": "Mint Wash",
+  "category": "Pastel Washes",
+  "file": "02-mint-wash.jpg",
+  "thumb": "thumbs/02-mint-wash.jpg",
+  "swatch": "#bfe5d8"
+ },
+ {
+  "id": "peach-wash",
+  "name": "Peach Wash",
+  "category": "Pastel Washes",
+  "file": "03-peach-wash.jpg",
+  "thumb": "thumbs/03-peach-wash.jpg",
+  "swatch": "#f7c3ab"
+ },
+ {
+  "id": "blush-wash",
+  "name": "Blush Wash",
+  "category": "Pastel Washes",
+  "file": "04-blush-wash.jpg",
+  "thumb": "thumbs/04-blush-wash.jpg",
+  "swatch": "#f5cad0"
+ },
+ {
+  "id": "butter-wash",
+  "name": "Butter Wash",
+  "category": "Pastel Washes",
+  "file": "05-butter-wash.jpg",
+  "thumb": "thumbs/05-butter-wash.jpg",
+  "swatch": "#fde2a2"
+ },
+ {
+  "id": "periwinkle-wash",
+  "name": "Periwinkle Wash",
+  "category": "Pastel Washes",
+  "file": "06-periwinkle-wash.jpg",
+  "thumb": "thumbs/06-periwinkle-wash.jpg",
+  "swatch": "#8f99da"
+ },
+ {
+  "id": "sage-wash",
+  "name": "Sage Wash",
+  "category": "Pastel Washes",
+  "file": "07-sage-wash.jpg",
+  "thumb": "thumbs/07-sage-wash.jpg",
+  "swatch": "#c9dcb8"
+ },
+ {
+  "id": "sand-wash",
+  "name": "Sand Wash",
+  "category": "Pastel Washes",
+  "file": "08-sand-wash.jpg",
+  "thumb": "thumbs/08-sand-wash.jpg",
+  "swatch": "#ead8ba"
+ },
+ {
+  "id": "dove-gray-wash",
+  "name": "Dove Gray Wash",
+  "category": "Pastel Washes",
+  "file": "09-dove-gray-wash.jpg",
+  "thumb": "thumbs/09-dove-gray-wash.jpg",
+  "swatch": "#cfd2d6"
+ },
+ {
+  "id": "morning-blue",
+  "name": "Morning Blue",
+  "category": "Soft Gradients",
+  "file": "10-morning-blue.jpg",
+  "thumb": "thumbs/10-morning-blue.jpg",
+  "swatch": "#b8d4ec"
+ },
+ {
+  "id": "rose-rising",
+  "name": "Rose Rising",
+  "category": "Soft Gradients",
+  "file": "11-rose-rising.jpg",
+  "thumb": "thumbs/11-rose-rising.jpg",
+  "swatch": "#f2b8c2"
+ },
+ {
+  "id": "meadow",
+  "name": "Meadow",
+  "category": "Soft Gradients",
+  "file": "12-meadow.jpg",
+  "thumb": "thumbs/12-meadow.jpg",
+  "swatch": "#bcd8a6"
+ },
+ {
+  "id": "sunrise-gold",
+  "name": "Sunrise Gold",
+  "category": "Soft Gradients",
+  "file": "13-sunrise-gold.jpg",
+  "thumb": "thumbs/13-sunrise-gold.jpg",
+  "swatch": "#fbd98e"
+ },
+ {
+  "id": "pumpkin-glow",
+  "name": "Pumpkin Glow",
+  "category": "Soft Gradients",
+  "file": "14-pumpkin-glow.jpg",
+  "thumb": "thumbs/14-pumpkin-glow.jpg",
+  "swatch": "#f8c08c"
+ },
+ {
+  "id": "storm-gray",
+  "name": "Storm Gray",
+  "category": "Soft Gradients",
+  "file": "15-storm-gray.jpg",
+  "thumb": "thumbs/15-storm-gray.jpg",
+  "swatch": "#c4c7cc"
+ },
+ {
+  "id": "autumn-tan",
+  "name": "Autumn Tan",
+  "category": "Soft Gradients",
+  "file": "16-autumn-tan.jpg",
+  "thumb": "thumbs/16-autumn-tan.jpg",
+  "swatch": "#dcc0a0"
+ },
+ {
+  "id": "spring-top",
+  "name": "Spring Top",
+  "category": "Soft Gradients",
+  "file": "17-spring-top.jpg",
+  "thumb": "thumbs/17-spring-top.jpg",
+  "swatch": "#cfe8c0"
+ },
+ {
+  "id": "ocean-side",
+  "name": "Ocean Side",
+  "category": "Soft Gradients",
+  "file": "18-ocean-side.jpg",
+  "thumb": "thumbs/18-ocean-side.jpg",
+  "swatch": "#a9d4dc"
+ },
+ {
+  "id": "cotton-candy",
+  "name": "Cotton Candy",
+  "category": "Blends",
+  "file": "19-cotton-candy.jpg",
+  "thumb": "thumbs/19-cotton-candy.jpg",
+  "swatch": "#f4c3d2"
+ },
+ {
+  "id": "lilac-mint",
+  "name": "Lilac & Mint",
+  "category": "Blends",
+  "file": "20-lilac-mint.jpg",
+  "thumb": "thumbs/20-lilac-mint.jpg",
+  "swatch": "#d6c6ee"
+ },
+ {
+  "id": "peach-butter",
+  "name": "Peach & Butter",
+  "category": "Blends",
+  "file": "21-peach-butter.jpg",
+  "thumb": "thumbs/21-peach-butter.jpg",
+  "swatch": "#f7bfa6"
+ },
+ {
+  "id": "sea-sky",
+  "name": "Sea & Sky",
+  "category": "Blends",
+  "file": "22-sea-sky.jpg",
+  "thumb": "thumbs/22-sea-sky.jpg",
+  "swatch": "#9fd0c8"
+ },
+ {
+  "id": "sunset",
+  "name": "Sunset",
+  "category": "Blends",
+  "file": "23-sunset.jpg",
+  "thumb": "thumbs/23-sunset.jpg",
+  "swatch": "#f6b38f"
+ },
+ {
+  "id": "blue-corners",
+  "name": "Blue Corners",
+  "category": "Corner Washes",
+  "file": "24-blue-corners.jpg",
+  "thumb": "thumbs/24-blue-corners.jpg",
+  "swatch": "#a9cbe8"
+ },
+ {
+  "id": "blush-corners",
+  "name": "Blush Corners",
+  "category": "Corner Washes",
+  "file": "25-blush-corners.jpg",
+  "thumb": "thumbs/25-blush-corners.jpg",
+  "swatch": "#efb0bd"
+ },
+ {
+  "id": "green-corners",
+  "name": "Green Corners",
+  "category": "Corner Washes",
+  "file": "26-green-corners.jpg",
+  "thumb": "thumbs/26-green-corners.jpg",
+  "swatch": "#a7cf9c"
+ },
+ {
+  "id": "gold-teal",
+  "name": "Gold & Teal",
+  "category": "Corner Washes",
+  "file": "27-gold-teal.jpg",
+  "thumb": "thumbs/27-gold-teal.jpg",
+  "swatch": "#f3cc77"
+ },
+ {
+  "id": "four-pastels",
+  "name": "Four Pastels",
+  "category": "Corner Washes",
+  "file": "28-four-pastels.jpg",
+  "thumb": "thumbs/28-four-pastels.jpg",
+  "swatch": "#f3bdc8"
+ },
+ {
+  "id": "lavender-frame",
+  "name": "Lavender Frame",
+  "category": "Frames",
+  "file": "29-lavender-frame.jpg",
+  "thumb": "thumbs/29-lavender-frame.jpg",
+  "swatch": "#cdbbe8"
+ },
+ {
+  "id": "seafoam-frame",
+  "name": "Seafoam Frame",
+  "category": "Frames",
+  "file": "30-seafoam-frame.jpg",
+  "thumb": "thumbs/30-seafoam-frame.jpg",
+  "swatch": "#a6d8cb"
+ },
+ {
+  "id": "coral-frame",
+  "name": "Coral Frame",
+  "category": "Frames",
+  "file": "31-coral-frame.jpg",
+  "thumb": "thumbs/31-coral-frame.jpg",
+  "swatch": "#f4ad9a"
+ },
+ {
+  "id": "evergreen-frame",
+  "name": "Evergreen Frame",
+  "category": "Frames",
+  "file": "32-evergreen-frame.jpg",
+  "thumb": "thumbs/32-evergreen-frame.jpg",
+  "swatch": "#6f9c7f"
+ },
+ {
+  "id": "teal-mountains",
+  "name": "Teal Mountains",
+  "category": "Landscapes",
+  "file": "33-teal-mountains.jpg",
+  "thumb": "thumbs/33-teal-mountains.jpg",
+  "swatch": "#b5d7d6"
+ },
+ {
+  "id": "purple-hills",
+  "name": "Purple Hills",
+  "category": "Landscapes",
+  "file": "34-purple-hills.jpg",
+  "thumb": "thumbs/34-purple-hills.jpg",
+  "swatch": "#d9cde9"
+ },
+ {
+  "id": "alaska-range",
+  "name": "Alaska Range",
+  "category": "Landscapes",
+  "file": "35-alaska-range.jpg",
+  "thumb": "thumbs/35-alaska-range.jpg",
+  "swatch": "#d6e2ec"
+ },
+ {
+  "id": "spruce-ridge",
+  "name": "Spruce Ridge",
+  "category": "Landscapes",
+  "file": "36-spruce-ridge.jpg",
+  "thumb": "thumbs/36-spruce-ridge.jpg",
+  "swatch": "#cfe0c9"
+ },
+ {
+  "id": "desert-dusk",
+  "name": "Desert Dusk",
+  "category": "Landscapes",
+  "file": "37-desert-dusk.jpg",
+  "thumb": "thumbs/37-desert-dusk.jpg",
+  "swatch": "#f6d5b5"
+ },
+ {
+  "id": "blue-ribbon",
+  "name": "Blue Ribbon",
+  "category": "Bands & Splashes",
+  "file": "38-blue-ribbon.jpg",
+  "thumb": "thumbs/38-blue-ribbon.jpg",
+  "swatch": "#b4d1ec"
+ },
+ {
+  "id": "pink-ribbon",
+  "name": "Pink Ribbon",
+  "category": "Bands & Splashes",
+  "file": "39-pink-ribbon.jpg",
+  "thumb": "thumbs/39-pink-ribbon.jpg",
+  "swatch": "#f1bac6"
+ },
+ {
+  "id": "rainbow-splash",
+  "name": "Rainbow Splash",
+  "category": "Bands & Splashes",
+  "file": "40-rainbow-splash.jpg",
+  "thumb": "thumbs/40-rainbow-splash.jpg",
+  "swatch": "#f3b3c0"
+ },
+ {
+  "id": "indigo-splash",
+  "name": "Indigo Splash",
+  "category": "Bands & Splashes",
+  "file": "41-indigo-splash.jpg",
+  "thumb": "thumbs/41-indigo-splash.jpg",
+  "swatch": "#8c9bd6"
+ },
+ {
+  "id": "citrus-splash",
+  "name": "Citrus Splash",
+  "category": "Bands & Splashes",
+  "file": "42-citrus-splash.jpg",
+  "thumb": "thumbs/42-citrus-splash.jpg",
+  "swatch": "#f9c77f"
+ },
+ {
+  "id": "midnight-navy",
+  "name": "Midnight Navy",
+  "category": "Deep & Holiday",
+  "file": "43-midnight-navy.jpg",
+  "thumb": "thumbs/43-midnight-navy.jpg",
+  "swatch": "#1f2f5c"
+ },
+ {
+  "id": "evergreen",
+  "name": "Evergreen",
+  "category": "Deep & Holiday",
+  "file": "44-evergreen.jpg",
+  "thumb": "thumbs/44-evergreen.jpg",
+  "swatch": "#1d4a32"
+ },
+ {
+  "id": "cranberry",
+  "name": "Cranberry",
+  "category": "Deep & Holiday",
+  "file": "45-cranberry.jpg",
+  "thumb": "thumbs/45-cranberry.jpg",
+  "swatch": "#6e1f2f"
+ },
+ {
+  "id": "charcoal",
+  "name": "Charcoal",
+  "category": "Deep & Holiday",
+  "file": "46-charcoal.jpg",
+  "thumb": "thumbs/46-charcoal.jpg",
+  "swatch": "#33363b"
+ },
+ {
+  "id": "plum",
+  "name": "Plum",
+  "category": "Deep & Holiday",
+  "file": "47-plum.jpg",
+  "thumb": "thumbs/47-plum.jpg",
+  "swatch": "#4a2a55"
+ },
+ {
+  "id": "cream-paper",
+  "name": "Cream Paper",
+  "category": "Paper",
+  "file": "48-cream-paper.jpg",
+  "thumb": "thumbs/48-cream-paper.jpg",
+  "swatch": "#f8f2e6"
+ },
+ {
+  "id": "white-paper",
+  "name": "White Paper",
+  "category": "Paper",
+  "file": "49-white-paper.jpg",
+  "thumb": "thumbs/49-white-paper.jpg",
+  "swatch": "#fdfdfb"
+ },
+ {
+  "id": "kraft-paper",
+  "name": "Kraft Paper",
+  "category": "Paper",
+  "file": "50-kraft-paper.jpg",
+  "thumb": "thumbs/50-kraft-paper.jpg",
+  "swatch": "#d9c3a0"
+ },
+ {
+  "id": "spruce-forest",
+  "name": "Spruce Forest Mist",
+  "category": "Botanical",
+  "file": "51-spruce-forest.jpg",
+  "thumb": "thumbs/51-spruce-forest.jpg",
+  "swatch": "#fefdfa"
+ },
+ {
+  "id": "birch-grove",
+  "name": "Birch Grove",
+  "category": "Botanical",
+  "file": "52-birch-grove.jpg",
+  "thumb": "thumbs/52-birch-grove.jpg",
+  "swatch": "#fefdfa"
+ },
+ {
+  "id": "juniper-border",
+  "name": "Juniper Corners",
+  "category": "Botanical",
+  "file": "53-juniper-border.jpg",
+  "thumb": "thumbs/53-juniper-border.jpg",
+  "swatch": "#f8f3e9"
+ },
+ {
+  "id": "fern-shade",
+  "name": "Fern Shade",
+  "category": "Botanical",
+  "file": "54-fern-shade.jpg",
+  "thumb": "thumbs/54-fern-shade.jpg",
+  "swatch": "#d9e2c7"
+ },
+ {
+  "id": "wildflower-border",
+  "name": "Wildflower Border",
+  "category": "Botanical",
+  "file": "55-wildflower-border.jpg",
+  "thumb": "thumbs/55-wildflower-border.jpg",
+  "swatch": "#f8f3e9"
+ },
+ {
+  "id": "forget-me-not",
+  "name": "Forget-me-not",
+  "category": "Botanical",
+  "file": "56-forget-me-not.jpg",
+  "thumb": "thumbs/56-forget-me-not.jpg",
+  "swatch": "#d9e5eb"
+ },
+ {
+  "id": "fireweed-meadow",
+  "name": "Fireweed Meadow",
+  "category": "Botanical",
+  "file": "57-fireweed-meadow.jpg",
+  "thumb": "thumbs/57-fireweed-meadow.jpg",
+  "swatch": "#dfe8ed"
+ },
+ {
+  "id": "cattail-marsh",
+  "name": "Cattail Marsh",
+  "category": "Botanical",
+  "file": "58-cattail-marsh.jpg",
+  "thumb": "thumbs/58-cattail-marsh.jpg",
+  "swatch": "#f0e3cf"
+ },
+ {
+  "id": "bee-garden",
+  "name": "Bee Garden",
+  "category": "Botanical",
+  "file": "59-bee-garden.jpg",
+  "thumb": "thumbs/59-bee-garden.jpg",
+  "swatch": "#fae8c3"
+ },
+ {
+  "id": "vine-and-laurel",
+  "name": "Vine & Laurel",
+  "category": "Botanical",
+  "file": "60-vine-and-laurel.jpg",
+  "thumb": "thumbs/60-vine-and-laurel.jpg",
+  "swatch": "#fefdfa"
+ },
+ {
+  "id": "snowfall",
+  "name": "Snowfall",
+  "category": "Seasonal",
+  "file": "61-snowfall.jpg",
+  "thumb": "thumbs/61-snowfall.jpg",
+  "swatch": "#e0dfdc"
+ },
+ {
+  "id": "winter-spruce",
+  "name": "Winter Spruce Corners",
+  "category": "Seasonal",
+  "file": "62-winter-spruce.jpg",
+  "thumb": "thumbs/62-winter-spruce.jpg",
+  "swatch": "#fefdfa"
+ },
+ {
+  "id": "poinsettia-corners",
+  "name": "Poinsettia Corners",
+  "category": "Seasonal",
+  "file": "63-poinsettia-corners.jpg",
+  "thumb": "thumbs/63-poinsettia-corners.jpg",
+  "swatch": "#f8f3e9"
+ },
+ {
+  "id": "holly-garland",
+  "name": "Holly Garland",
+  "category": "Seasonal",
+  "file": "64-holly-garland.jpg",
+  "thumb": "thumbs/64-holly-garland.jpg",
+  "swatch": "#fefdfa"
+ },
+ {
+  "id": "evergreen-night",
+  "name": "Evergreen Night",
+  "category": "Seasonal",
+  "file": "65-evergreen-night.jpg",
+  "thumb": "thumbs/65-evergreen-night.jpg",
+  "swatch": "#3c496b"
+ },
+ {
+  "id": "birch-snow",
+  "name": "Birch & Snow",
+  "category": "Seasonal",
+  "file": "66-birch-snow.jpg",
+  "thumb": "thumbs/66-birch-snow.jpg",
+  "swatch": "#d9e5eb"
+ },
+ {
+  "id": "autumn-leaves",
+  "name": "Autumn Leaves",
+  "category": "Seasonal",
+  "file": "67-autumn-leaves.jpg",
+  "thumb": "thumbs/67-autumn-leaves.jpg",
+  "swatch": "#f8f3e9"
+ },
+ {
+  "id": "falling-aspen",
+  "name": "Falling Aspen",
+  "category": "Seasonal",
+  "file": "68-falling-aspen.jpg",
+  "thumb": "thumbs/68-falling-aspen.jpg",
+  "swatch": "#f0e3cf"
+ },
+ {
+  "id": "harvest-wheat",
+  "name": "Harvest Wheat",
+  "category": "Seasonal",
+  "file": "69-harvest-wheat.jpg",
+  "thumb": "thumbs/69-harvest-wheat.jpg",
+  "swatch": "#f8f3e9"
+ },
+ {
+  "id": "sunflower-corner",
+  "name": "Sunflower Corner",
+  "category": "Seasonal",
+  "file": "70-sunflower-corner.jpg",
+  "thumb": "thumbs/70-sunflower-corner.jpg",
+  "swatch": "#fae8c3"
+ },
+ {
+  "id": "clover-meadow",
+  "name": "Clover Meadow",
+  "category": "Seasonal",
+  "file": "71-clover-meadow.jpg",
+  "thumb": "thumbs/71-clover-meadow.jpg",
+  "swatch": "#c9e2d4"
+ },
+ {
+  "id": "soft-hearts",
+  "name": "Soft Hearts",
+  "category": "Seasonal",
+  "file": "72-soft-hearts.jpg",
+  "thumb": "thumbs/72-soft-hearts.jpg",
+  "swatch": "#f6d8d8"
+ },
+ {
+  "id": "spring-tulips",
+  "name": "Spring Tulips",
+  "category": "Seasonal",
+  "file": "73-spring-tulips.jpg",
+  "thumb": "thumbs/73-spring-tulips.jpg",
+  "swatch": "#f2c9b6"
+ },
+ {
+  "id": "starry-summer",
+  "name": "Stars & Stripes Soft",
+  "category": "Seasonal",
+  "file": "74-starry-summer.jpg",
+  "thumb": "thumbs/74-starry-summer.jpg",
+  "swatch": "#fefdfa"
+ },
+ {
+  "id": "moth-study",
+  "name": "Moth Study",
+  "category": "Vintage",
+  "file": "75-moth-study.jpg",
+  "thumb": "thumbs/75-moth-study.jpg",
+  "swatch": "#f8f3e9"
+ },
+ {
+  "id": "botanical-plate",
+  "name": "Botanical Plate",
+  "category": "Vintage",
+  "file": "76-botanical-plate.jpg",
+  "thumb": "thumbs/76-botanical-plate.jpg",
+  "swatch": "#f8f3e9"
+ },
+ {
+  "id": "butterfly-garden",
+  "name": "Butterfly Garden",
+  "category": "Vintage",
+  "file": "77-butterfly-garden.jpg",
+  "thumb": "thumbs/77-butterfly-garden.jpg",
+  "swatch": "#fefdfa"
+ },
+ {
+  "id": "wildflower-plate",
+  "name": "Wildflower Plate",
+  "category": "Vintage",
+  "file": "78-wildflower-plate.jpg",
+  "thumb": "thumbs/78-wildflower-plate.jpg",
+  "swatch": "#f8f3e9"
+ },
+ {
+  "id": "woodland-floor",
+  "name": "Woodland Floor",
+  "category": "Vintage",
+  "file": "79-woodland-floor.jpg",
+  "thumb": "thumbs/79-woodland-floor.jpg",
+  "swatch": "#f0e3cf"
+ },
+ {
+  "id": "berry-wreath",
+  "name": "Berry Corners",
+  "category": "Vintage",
+  "file": "80-berry-wreath.jpg",
+  "thumb": "thumbs/80-berry-wreath.jpg",
+  "swatch": "#fefdfa"
+ },
+ {
+  "id": "chickadee-birch",
+  "name": "Chickadees & Birch",
+  "category": "Vintage",
+  "file": "81-chickadee-birch.jpg",
+  "thumb": "thumbs/81-chickadee-birch.jpg",
+  "swatch": "#fefdfa"
+ },
+ {
+  "id": "winter-birds",
+  "name": "Winter Birds",
+  "category": "Seasonal",
+  "file": "82-winter-birds.jpg",
+  "thumb": "thumbs/82-winter-birds.jpg",
+  "swatch": "#fefdfa"
+ },
+ {
+  "id": "field-sketchbook",
+  "name": "Field Sketchbook",
+  "category": "Vintage",
+  "file": "83-field-sketchbook.jpg",
+  "thumb": "thumbs/83-field-sketchbook.jpg",
+  "swatch": "#f8f3e9"
+ },
+ {
+  "id": "nest-and-blossom",
+  "name": "Nest & Blossom",
+  "category": "Seasonal",
+  "file": "84-nest-and-blossom.jpg",
+  "thumb": "thumbs/84-nest-and-blossom.jpg",
+  "swatch": "#f8f3e9"
+ },
+ {
+  "id": "woodland-friends",
+  "name": "Woodland Friends",
+  "category": "Vintage",
+  "file": "85-woodland-friends.jpg",
+  "thumb": "thumbs/85-woodland-friends.jpg",
+  "swatch": "#fefdfa"
+ }
+]

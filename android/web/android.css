@@ -1,0 +1,98 @@
+/* Android: touch and small screens. Loaded after styles.css. */
+html.android, html.android body { -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; overscroll-behavior: none; }
+html.android input, html.android textarea, html.android [contenteditable] { -webkit-user-select: text; user-select: text; }
+html.android button, html.android .thumb, html.android .stk-tile, html.android .bg-tile { touch-action: manipulation; }
+
+/* drags on the page move things instead of scrolling */
+html.android #overlay .slot, html.android #overlay .stk, html.android #overlay .tbox, html.android #overlay .daycell, html.android #overlay .handle { touch-action: none; }
+html.android .pe-stage canvas, html.android .dm-stage canvas { touch-action: none; }
+
+/* bigger grab handles for fingers */
+html.android .handle { width: 22px; height: 22px; border-radius: 6px; }
+html.android .handle.nw { left: -12px; top: -12px; }
+html.android .handle.ne { right: -12px; top: -12px; }
+html.android .handle.sw { left: -12px; bottom: -12px; }
+html.android .handle.se { right: -12px; bottom: -12px; }
+html.android .thumb .tdate { opacity: 1; }
+html.android .thumb.sel { outline: 3px solid var(--accent); outline-offset: -3px; }
+html.android .thumb.sel::after { content: '✓'; position: absolute; top: 5px; right: 5px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+html.android select, html.android input:not([type=checkbox]):not([type=radio]):not([type=range]) { min-height: 36px; }
+html.android input[type=range] { height: 28px; }
+html.android .photo-tools input[type=range] { width: 110px; }
+
+/* the panel folds away when its tab is tapped again */
+body.panel-closed #panel { display: none; }
+#main { position: relative; }
+
+/* ---------- narrower screens: icon-only top bar that scrolls sideways if it has to */
+@media (max-width: 1400px) {
+  html.android #topbar { gap: 8px; padding: 0 8px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+  html.android #topbar::-webkit-scrollbar { display: none; }
+  html.android .brand > span:last-child { display: none; }
+  html.android #projName { width: 170px; font-size: 15px; }
+  html.android .tb { min-width: 40px; padding: 4px 5px; }
+  html.android .tb span { display: none; }
+  html.android .tb svg { width: 22px; height: 22px; }
+  html.android .sep { margin: 0 3px; }
+  html.android .toggle { font-size: 11px; padding: 0 3px; }
+  html.android .right { gap: 6px; }
+  html.android .right .btn { padding: 7px 12px; }
+}
+
+/* ---------- phones and small tablets: the panel floats over the page as a drawer */
+body.drawer #panel { position: absolute; left: var(--rail-w); top: 0; bottom: 0; z-index: 30; width: min(var(--panel-w), calc(100vw - var(--rail-w) - 28px)); box-shadow: 8px 0 28px rgba(0,0,0,.2); }
+body.drawer { --rail-w: 62px; }
+body.drawer #rail button { padding: 9px 2px; font-size: 10.5px; }
+body.drawer #rail button svg { width: 23px; height: 23px; }
+body.drawer .nav-arrow { width: 34px; height: 34px; }
+body.drawer .nav-arrow.left { left: 6px; }
+body.drawer .nav-arrow.right { right: 6px; }
+body.drawer #pageTabs { padding: 6px 8px 2px; }
+body.drawer #pageTabs button { padding: 2px 5px; font-size: 12px; }
+body.drawer .photo-tools { max-width: calc(100% - 12px); overflow-x: auto; scrollbar-width: none; }
+
+/* ---------- short screens (a phone held sideways) */
+body.short #topbar { height: 46px; }
+body.short #main { height: calc(100% - 46px); }
+body.short .logo-mark { width: 22px; height: 22px; }
+body.short #sizeLabel { display: none; }
+body.short #storyboard { height: 74px; padding: 0 8px; }
+body.short #storyStrip { padding: 6px 2px; gap: 8px; }
+body.short .story-item canvas { height: 44px !important; width: auto !important; }
+body.short .story-item span { display: none; }
+body.short #pageTabs { display: none; }
+body.short .photo-tools { min-height: 34px; padding: 3px 6px; margin-top: 2px; }
+body.short #hintBar { display: none; }
+body.short #rail button { padding: 6px 2px; gap: 2px; }
+body.short #rail button svg { width: 21px; height: 21px; }
+
+/* ---------- windows on a small screen */
+html.android #modal { max-width: 96vw; max-height: 92vh; padding: 16px 16px; }
+html.android #modal.wide { width: 98vw; height: 94vh; max-height: 94vh; padding: 0; }
+@media (max-width: 900px) and (orientation: portrait) {
+  html.android .pe { flex-direction: column; }
+  html.android .pe-side { width: auto; max-height: 48%; border-left: 0; border-top: 1px solid var(--line); }
+  html.android .dm { flex-direction: column; overflow-y: auto; }
+  html.android .dm-left { flex: none; height: 62vh; }
+  html.android .dm-right { width: auto; flex: none; border-left: 0; overflow: visible; }
+  html.android .dm-ctl { max-height: none; }
+}
+@media (max-height: 560px) {
+  html.android .pe-side h2, html.android .pe-side > p { display: none; }
+}
+@media (max-width: 1000px) and (orientation: landscape) {
+  html.android .dm-right { width: 360px; flex-basis: 360px; }
+  html.android .pe-side { width: 290px; }
+}
+
+#aPlace { position: absolute; left: 14px; right: 14px; bottom: 14px; z-index: 8; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+body.drawer #panel .tab[data-tab=photos] { padding-bottom: 70px; }
+/* a phone's top bar: the less-used switches go, Preview keeps only its icon */
+@media (max-width: 1000px) {
+  html.android #guideToggle, html.android label.toggle:has(#guideToggle) { display: none; }
+  html.android #btnPreview { font-size: 0; gap: 0; padding: 7px 10px; }
+  html.android #btnPreview svg { width: 20px; height: 20px; }
+  html.android .zoom button { width: 26px; }
+  html.android #zoomLabel { min-width: 34px; }
+  html.android #projName { width: 130px; }
+}

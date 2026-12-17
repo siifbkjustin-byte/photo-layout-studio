@@ -1,0 +1,1739 @@
+[
+ {
+  "id": "spruce-branch",
+  "name": "Spruce branch",
+  "category": "Winter",
+  "file": "spruce-branch.webp",
+  "thumb": "thumbs/spruce-branch.webp",
+  "w": 400,
+  "h": 360
+ },
+ {
+  "id": "spruce-tree",
+  "name": "Black spruce",
+  "category": "Winter",
+  "file": "spruce-tree.webp",
+  "thumb": "thumbs/spruce-tree.webp",
+  "w": 300,
+  "h": 460
+ },
+ {
+  "id": "juniper",
+  "name": "Juniper sprig",
+  "category": "Winter",
+  "file": "juniper.webp",
+  "thumb": "thumbs/juniper.webp",
+  "w": 400,
+  "h": 360,
+  "hidden": true
+ },
+ {
+  "id": "pinecone",
+  "name": "Pinecone",
+  "category": "Winter",
+  "file": "pinecone.webp",
+  "thumb": "thumbs/pinecone.webp",
+  "w": 300,
+  "h": 360,
+  "hidden": true
+ },
+ {
+  "id": "birch-trunks",
+  "name": "Birch trunks",
+  "category": "Winter",
+  "file": "birch-trunks.webp",
+  "thumb": "thumbs/birch-trunks.webp",
+  "w": 280,
+  "h": 500
+ },
+ {
+  "id": "birch-twig",
+  "name": "Birch twig in spring",
+  "category": "Spring",
+  "file": "birch-twig.webp",
+  "thumb": "thumbs/birch-twig.webp",
+  "w": 400,
+  "h": 220
+ },
+ {
+  "id": "maple-leaf",
+  "name": "Maple leaf",
+  "category": "Fall",
+  "file": "maple-leaf.webp",
+  "thumb": "thumbs/maple-leaf.webp",
+  "w": 260,
+  "h": 260
+ },
+ {
+  "id": "maple-leaves",
+  "name": "Maple leaves",
+  "category": "Fall",
+  "file": "maple-leaves.webp",
+  "thumb": "thumbs/maple-leaves.webp",
+  "w": 400,
+  "h": 300
+ },
+ {
+  "id": "oak-leaf",
+  "name": "Oak leaf",
+  "category": "Fall",
+  "file": "oak-leaf.webp",
+  "thumb": "thumbs/oak-leaf.webp",
+  "w": 360,
+  "h": 200
+ },
+ {
+  "id": "aspen-leaves",
+  "name": "Aspen leaves",
+  "category": "Fall",
+  "file": "aspen-leaves.webp",
+  "thumb": "thumbs/aspen-leaves.webp",
+  "w": 380,
+  "h": 260
+ },
+ {
+  "id": "acorns",
+  "name": "Acorns",
+  "category": "Fall",
+  "file": "acorns.webp",
+  "thumb": "thumbs/acorns.webp",
+  "w": 320,
+  "h": 260
+ },
+ {
+  "id": "pumpkin",
+  "name": "Pumpkin",
+  "category": "Fall",
+  "file": "pumpkin.webp",
+  "thumb": "thumbs/pumpkin.webp",
+  "w": 320,
+  "h": 290
+ },
+ {
+  "id": "wheat",
+  "name": "Wheat sheaf",
+  "category": "Fall",
+  "file": "wheat.webp",
+  "thumb": "thumbs/wheat.webp",
+  "w": 300,
+  "h": 400
+ },
+ {
+  "id": "poinsettia",
+  "name": "Poinsettia",
+  "category": "Holidays",
+  "file": "poinsettia.webp",
+  "thumb": "thumbs/poinsettia.webp",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "holly",
+  "name": "Holly",
+  "category": "Holidays",
+  "file": "holly.webp",
+  "thumb": "thumbs/holly.webp",
+  "w": 380,
+  "h": 330,
+  "hidden": true
+ },
+ {
+  "id": "snowflake-1",
+  "name": "Snow crystal, star",
+  "category": "Winter",
+  "file": "snowflake-1.webp",
+  "thumb": "thumbs/snowflake-1.webp",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "id": "snowflake-2",
+  "name": "Snow crystal, fern",
+  "category": "Winter",
+  "file": "snowflake-2.webp",
+  "thumb": "thumbs/snowflake-2.webp",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "id": "snowflakes",
+  "name": "Snow crystal studies",
+  "category": "Winter",
+  "file": "snowflakes.webp",
+  "thumb": "thumbs/snowflakes.webp",
+  "w": 420,
+  "h": 300
+ },
+ {
+  "id": "ornament",
+  "name": "Glass ornament",
+  "category": "Holidays",
+  "file": "ornament.webp",
+  "thumb": "thumbs/ornament.webp",
+  "w": 300,
+  "h": 270
+ },
+ {
+  "id": "gold-star",
+  "name": "Star",
+  "category": "Holidays",
+  "file": "gold-star.webp",
+  "thumb": "thumbs/gold-star.webp",
+  "w": 260,
+  "h": 250
+ },
+ {
+  "id": "stars",
+  "name": "Stars, red white and blue",
+  "category": "Holidays",
+  "file": "stars.webp",
+  "thumb": "thumbs/stars.webp",
+  "w": 380,
+  "h": 240
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "category": "Spring",
+  "file": "heart.webp",
+  "thumb": "thumbs/heart.webp",
+  "w": 260,
+  "h": 240
+ },
+ {
+  "id": "hearts",
+  "name": "Hearts",
+  "category": "Spring",
+  "file": "hearts.webp",
+  "thumb": "thumbs/hearts.webp",
+  "w": 380,
+  "h": 260
+ },
+ {
+  "id": "clover",
+  "name": "Clover",
+  "category": "Spring",
+  "file": "clover.webp",
+  "thumb": "thumbs/clover.webp",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "id": "four-leaf-clover",
+  "name": "Four-leaf clover",
+  "category": "Spring",
+  "file": "four-leaf-clover.webp",
+  "thumb": "thumbs/four-leaf-clover.webp",
+  "w": 300,
+  "h": 300
+ },
+ {
+  "id": "clover-scatter",
+  "name": "Clover scatter",
+  "category": "Spring",
+  "file": "clover-scatter.webp",
+  "thumb": "thumbs/clover-scatter.webp",
+  "w": 400,
+  "h": 260
+ },
+ {
+  "id": "bee",
+  "name": "Bee",
+  "category": "Summer",
+  "file": "bee.webp",
+  "thumb": "thumbs/bee.webp",
+  "w": 260,
+  "h": 200,
+  "hidden": true
+ },
+ {
+  "id": "bees",
+  "name": "Bees with trail",
+  "category": "Summer",
+  "file": "bees.webp",
+  "thumb": "thumbs/bees.webp",
+  "w": 420,
+  "h": 240,
+  "hidden": true
+ },
+ {
+  "id": "butterfly",
+  "name": "Butterfly",
+  "category": "Summer",
+  "file": "butterfly.webp",
+  "thumb": "thumbs/butterfly.webp",
+  "w": 400,
+  "h": 320,
+  "hidden": true
+ },
+ {
+  "id": "tulips",
+  "name": "Tulips",
+  "category": "Spring",
+  "file": "tulips.webp",
+  "thumb": "thumbs/tulips.webp",
+  "w": 380,
+  "h": 400
+ },
+ {
+  "id": "eggs",
+  "name": "Speckled eggs",
+  "category": "Spring",
+  "file": "eggs.webp",
+  "thumb": "thumbs/eggs.webp",
+  "w": 320,
+  "h": 280,
+  "hidden": true
+ },
+ {
+  "id": "forget-me-nots",
+  "name": "Forget-me-nots",
+  "category": "Summer",
+  "file": "forget-me-nots.webp",
+  "thumb": "thumbs/forget-me-nots.webp",
+  "w": 400,
+  "h": 340,
+  "hidden": true
+ },
+ {
+  "id": "lavender",
+  "name": "Lavender",
+  "category": "Summer",
+  "file": "lavender.webp",
+  "thumb": "thumbs/lavender.webp",
+  "w": 320,
+  "h": 400
+ },
+ {
+  "id": "cattails",
+  "name": "Cattails",
+  "category": "Summer",
+  "file": "cattails.webp",
+  "thumb": "thumbs/cattails.webp",
+  "w": 300,
+  "h": 420
+ },
+ {
+  "id": "fireweed",
+  "name": "Fireweed",
+  "category": "Summer",
+  "file": "fireweed.webp",
+  "thumb": "thumbs/fireweed.webp",
+  "w": 320,
+  "h": 440,
+  "hidden": true
+ },
+ {
+  "id": "daisies",
+  "name": "Oxeye daisies",
+  "category": "Summer",
+  "file": "daisies.webp",
+  "thumb": "thumbs/daisies.webp",
+  "w": 340,
+  "h": 400
+ },
+ {
+  "id": "sunflower",
+  "name": "Sunflower",
+  "category": "Fall",
+  "file": "sunflower.webp",
+  "thumb": "thumbs/sunflower.webp",
+  "w": 400,
+  "h": 470
+ },
+ {
+  "id": "fern",
+  "name": "Wood fern",
+  "category": "Summer",
+  "file": "fern.webp",
+  "thumb": "thumbs/fern.webp",
+  "w": 380,
+  "h": 400
+ },
+ {
+  "id": "mountains",
+  "name": "Mountain study",
+  "category": "Accents",
+  "file": "mountains.webp",
+  "thumb": "thumbs/mountains.webp",
+  "w": 500,
+  "h": 300
+ },
+ {
+  "id": "laurel-wreath",
+  "name": "Laurel wreath",
+  "category": "Accents",
+  "file": "laurel-wreath.webp",
+  "thumb": "thumbs/laurel-wreath.webp",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "evergreen-corner",
+  "name": "Evergreen corner",
+  "category": "Holidays",
+  "file": "evergreen-corner.webp",
+  "thumb": "thumbs/evergreen-corner.webp",
+  "w": 360,
+  "h": 340
+ },
+ {
+  "id": "vine-divider",
+  "name": "Vine divider",
+  "category": "Accents",
+  "file": "vine-divider.webp",
+  "thumb": "thumbs/vine-divider.webp",
+  "w": 600,
+  "h": 120
+ },
+ {
+  "id": "ribbon-banner",
+  "name": "Ribbon banner",
+  "category": "Accents",
+  "file": "ribbon-banner.webp",
+  "thumb": "thumbs/ribbon-banner.webp",
+  "w": 500,
+  "h": 170
+ },
+ {
+  "id": "washi-tape",
+  "name": "Paper tape",
+  "category": "Accents",
+  "file": "washi-tape.webp",
+  "thumb": "thumbs/washi-tape.webp",
+  "w": 400,
+  "h": 92
+ },
+ {
+  "id": "stamp-frame",
+  "name": "Postage stamp frame",
+  "category": "Accents",
+  "file": "stamp-frame.webp",
+  "thumb": "thumbs/stamp-frame.webp",
+  "w": 300,
+  "h": 360
+ },
+ {
+  "id": "feather",
+  "name": "Gray feather",
+  "category": "Accents",
+  "file": "feather.webp",
+  "thumb": "thumbs/feather.webp",
+  "w": 360,
+  "h": 360
+ },
+ {
+  "id": "juniper-plate",
+  "name": "Juniper, vintage plate",
+  "category": "Botanical",
+  "file": "juniper-plate.webp",
+  "thumb": "thumbs/juniper-plate.webp",
+  "w": 420,
+  "h": 600
+ },
+ {
+  "id": "juniper-sprig-v",
+  "name": "Juniper sprig",
+  "category": "Winter",
+  "file": "juniper-sprig-v.webp",
+  "thumb": "thumbs/juniper-sprig-v.webp",
+  "w": 400,
+  "h": 300
+ },
+ {
+  "id": "spruce-cones",
+  "name": "Spruce with cones",
+  "category": "Winter",
+  "file": "spruce-cones.webp",
+  "thumb": "thumbs/spruce-cones.webp",
+  "w": 400,
+  "h": 260
+ },
+ {
+  "id": "pine-branch",
+  "name": "Pine branch",
+  "category": "Winter",
+  "file": "pine-branch.webp",
+  "thumb": "thumbs/pine-branch.webp",
+  "w": 400,
+  "h": 380
+ },
+ {
+  "id": "fir-twig",
+  "name": "Fir twig",
+  "category": "Winter",
+  "file": "fir-twig.webp",
+  "thumb": "thumbs/fir-twig.webp",
+  "w": 400,
+  "h": 250
+ },
+ {
+  "id": "cedar-frond",
+  "name": "Cedar frond",
+  "category": "Botanical",
+  "file": "cedar-frond.webp",
+  "thumb": "thumbs/cedar-frond.webp",
+  "w": 400,
+  "h": 610
+ },
+ {
+  "id": "larch-gold",
+  "name": "Larch, autumn",
+  "category": "Fall",
+  "file": "larch-gold.webp",
+  "thumb": "thumbs/larch-gold.webp",
+  "w": 400,
+  "h": 280
+ },
+ {
+  "id": "eucalyptus",
+  "name": "Eucalyptus",
+  "category": "Botanical",
+  "file": "eucalyptus.webp",
+  "thumb": "thumbs/eucalyptus.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "olive-branch",
+  "name": "Olive branch",
+  "category": "Botanical",
+  "file": "olive-branch.webp",
+  "thumb": "thumbs/olive-branch.webp",
+  "w": 400,
+  "h": 300
+ },
+ {
+  "id": "mistletoe",
+  "name": "Mistletoe",
+  "category": "Holidays",
+  "file": "mistletoe.webp",
+  "thumb": "thumbs/mistletoe.webp",
+  "w": 400,
+  "h": 380
+ },
+ {
+  "id": "holly-v",
+  "name": "Holly sprig",
+  "category": "Holidays",
+  "file": "holly-v.webp",
+  "thumb": "thumbs/holly-v.webp",
+  "w": 380,
+  "h": 340
+ },
+ {
+  "id": "rowan",
+  "name": "Mountain ash berries",
+  "category": "Fall",
+  "file": "rowan.webp",
+  "thumb": "thumbs/rowan.webp",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "highbush-cranberry",
+  "name": "Highbush cranberry",
+  "category": "Fall",
+  "file": "highbush-cranberry.webp",
+  "thumb": "thumbs/highbush-cranberry.webp",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "lingonberry",
+  "name": "Lingonberry",
+  "category": "Fall",
+  "file": "lingonberry.webp",
+  "thumb": "thumbs/lingonberry.webp",
+  "w": 380,
+  "h": 330
+ },
+ {
+  "id": "blueberry",
+  "name": "Blueberry branch",
+  "category": "Summer",
+  "file": "blueberry.webp",
+  "thumb": "thumbs/blueberry.webp",
+  "w": 400,
+  "h": 360
+ },
+ {
+  "id": "rose-hips",
+  "name": "Rose hips",
+  "category": "Fall",
+  "file": "rose-hips.webp",
+  "thumb": "thumbs/rose-hips.webp",
+  "w": 400,
+  "h": 360
+ },
+ {
+  "id": "wild-rose",
+  "name": "Wild rose",
+  "category": "Summer",
+  "file": "wild-rose.webp",
+  "thumb": "thumbs/wild-rose.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "cloudberry",
+  "name": "Cloudberry",
+  "category": "Summer",
+  "file": "cloudberry.webp",
+  "thumb": "thumbs/cloudberry.webp",
+  "w": 400,
+  "h": 430
+ },
+ {
+  "id": "bunchberry",
+  "name": "Bunchberry",
+  "category": "Summer",
+  "file": "bunchberry.webp",
+  "thumb": "thumbs/bunchberry.webp",
+  "w": 400,
+  "h": 430
+ },
+ {
+  "id": "labrador-tea",
+  "name": "Labrador tea",
+  "category": "Summer",
+  "file": "labrador-tea.webp",
+  "thumb": "thumbs/labrador-tea.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "lupine",
+  "name": "Lupine",
+  "category": "Summer",
+  "file": "lupine.webp",
+  "thumb": "thumbs/lupine.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "fireweed-v",
+  "name": "Fireweed",
+  "category": "Summer",
+  "file": "fireweed-v.webp",
+  "thumb": "thumbs/fireweed-v.webp",
+  "w": 380,
+  "h": 480
+ },
+ {
+  "id": "iris",
+  "name": "Wild iris",
+  "category": "Summer",
+  "file": "iris.webp",
+  "thumb": "thumbs/iris.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "forget-me-not-v",
+  "name": "Forget-me-not sprig",
+  "category": "Summer",
+  "file": "forget-me-not-v.webp",
+  "thumb": "thumbs/forget-me-not-v.webp",
+  "w": 380,
+  "h": 480
+ },
+ {
+  "id": "chamomile",
+  "name": "Chamomile",
+  "category": "Summer",
+  "file": "chamomile.webp",
+  "thumb": "thumbs/chamomile.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "yarrow",
+  "name": "Yarrow",
+  "category": "Summer",
+  "file": "yarrow.webp",
+  "thumb": "thumbs/yarrow.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "poppy",
+  "name": "Poppy",
+  "category": "Summer",
+  "file": "poppy.webp",
+  "thumb": "thumbs/poppy.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "peony",
+  "name": "Peony",
+  "category": "Spring",
+  "file": "peony.webp",
+  "thumb": "thumbs/peony.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "anemone",
+  "name": "Anemone",
+  "category": "Spring",
+  "file": "anemone.webp",
+  "thumb": "thumbs/anemone.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "lily-of-the-valley",
+  "name": "Lily of the valley",
+  "category": "Spring",
+  "file": "lily-of-the-valley.webp",
+  "thumb": "thumbs/lily-of-the-valley.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "snowdrops",
+  "name": "Snowdrops",
+  "category": "Winter",
+  "file": "snowdrops.webp",
+  "thumb": "thumbs/snowdrops.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "crocus",
+  "name": "Crocus",
+  "category": "Spring",
+  "file": "crocus.webp",
+  "thumb": "thumbs/crocus.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "daffodil",
+  "name": "Daffodil",
+  "category": "Spring",
+  "file": "daffodil.webp",
+  "thumb": "thumbs/daffodil.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "tulip-striped",
+  "name": "Striped tulip",
+  "category": "Spring",
+  "file": "tulip-striped.webp",
+  "thumb": "thumbs/tulip-striped.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "pussy-willow",
+  "name": "Pussy willow",
+  "category": "Spring",
+  "file": "pussy-willow.webp",
+  "thumb": "thumbs/pussy-willow.webp",
+  "w": 320,
+  "h": 480
+ },
+ {
+  "id": "dandelion-clock",
+  "name": "Dandelion clock",
+  "category": "Summer",
+  "file": "dandelion-clock.webp",
+  "thumb": "thumbs/dandelion-clock.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "thistle",
+  "name": "Thistle",
+  "category": "Summer",
+  "file": "thistle.webp",
+  "thumb": "thumbs/thistle.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "oats",
+  "name": "Oats and grasses",
+  "category": "Fall",
+  "file": "oats.webp",
+  "thumb": "thumbs/oats.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "ginkgo",
+  "name": "Ginkgo leaves",
+  "category": "Fall",
+  "file": "ginkgo.webp",
+  "thumb": "thumbs/ginkgo.webp",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "birch-leaves",
+  "name": "Birch leaves",
+  "category": "Fall",
+  "file": "birch-leaves.webp",
+  "thumb": "thumbs/birch-leaves.webp",
+  "w": 400,
+  "h": 240
+ },
+ {
+  "id": "maple-v",
+  "name": "Red maple leaf and seeds",
+  "category": "Fall",
+  "file": "maple-v.webp",
+  "thumb": "thumbs/maple-v.webp",
+  "w": 400,
+  "h": 380
+ },
+ {
+  "id": "maple-trio",
+  "name": "Maple leaves, trio",
+  "category": "Fall",
+  "file": "maple-trio.webp",
+  "thumb": "thumbs/maple-trio.webp",
+  "w": 400,
+  "h": 380
+ },
+ {
+  "id": "oak-acorns",
+  "name": "Oak and acorns",
+  "category": "Fall",
+  "file": "oak-acorns.webp",
+  "thumb": "thumbs/oak-acorns.webp",
+  "w": 400,
+  "h": 340
+ },
+ {
+  "id": "fern-v",
+  "name": "Fern frond",
+  "category": "Botanical",
+  "file": "fern-v.webp",
+  "thumb": "thumbs/fern-v.webp",
+  "w": 380,
+  "h": 480
+ },
+ {
+  "id": "fly-agaric",
+  "name": "Red mushrooms",
+  "category": "Fall",
+  "file": "fly-agaric.webp",
+  "thumb": "thumbs/fly-agaric.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "chanterelles",
+  "name": "Chanterelles",
+  "category": "Fall",
+  "file": "chanterelles.webp",
+  "thumb": "thumbs/chanterelles.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "boletes",
+  "name": "Brown mushrooms",
+  "category": "Fall",
+  "file": "boletes.webp",
+  "thumb": "thumbs/boletes.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "moth-emperor",
+  "name": "Emperor moth",
+  "category": "Moths & Bugs",
+  "file": "moth-emperor.webp",
+  "thumb": "thumbs/moth-emperor.webp",
+  "w": 360,
+  "h": 260
+ },
+ {
+  "id": "moth-tiger",
+  "name": "Tiger moth",
+  "category": "Moths & Bugs",
+  "file": "moth-tiger.webp",
+  "thumb": "thumbs/moth-tiger.webp",
+  "w": 360,
+  "h": 260
+ },
+ {
+  "id": "moth-luna",
+  "name": "Luna moth",
+  "category": "Moths & Bugs",
+  "file": "moth-luna.webp",
+  "thumb": "thumbs/moth-luna.webp",
+  "w": 360,
+  "h": 380
+ },
+ {
+  "id": "moth-sphinx",
+  "name": "Sphinx moth",
+  "category": "Moths & Bugs",
+  "file": "moth-sphinx.webp",
+  "thumb": "thumbs/moth-sphinx.webp",
+  "w": 360,
+  "h": 260
+ },
+ {
+  "id": "moth-slate",
+  "name": "Slate blue moth",
+  "category": "Moths & Bugs",
+  "file": "moth-slate.webp",
+  "thumb": "thumbs/moth-slate.webp",
+  "w": 360,
+  "h": 260
+ },
+ {
+  "id": "moth-cream",
+  "name": "Cream moth",
+  "category": "Moths & Bugs",
+  "file": "moth-cream.webp",
+  "thumb": "thumbs/moth-cream.webp",
+  "w": 360,
+  "h": 260
+ },
+ {
+  "id": "moth-silk",
+  "name": "Silk moth",
+  "category": "Moths & Bugs",
+  "file": "moth-silk.webp",
+  "thumb": "thumbs/moth-silk.webp",
+  "w": 360,
+  "h": 260
+ },
+ {
+  "id": "moth-banded",
+  "name": "Banded brown moth",
+  "category": "Moths & Bugs",
+  "file": "moth-banded.webp",
+  "thumb": "thumbs/moth-banded.webp",
+  "w": 360,
+  "h": 260
+ },
+ {
+  "id": "bfly-mourning-cloak",
+  "name": "Mourning cloak",
+  "category": "Moths & Bugs",
+  "file": "bfly-mourning-cloak.webp",
+  "thumb": "thumbs/bfly-mourning-cloak.webp",
+  "w": 360,
+  "h": 300
+ },
+ {
+  "id": "bfly-swallowtail",
+  "name": "Swallowtail",
+  "category": "Moths & Bugs",
+  "file": "bfly-swallowtail.webp",
+  "thumb": "thumbs/bfly-swallowtail.webp",
+  "w": 360,
+  "h": 330
+ },
+ {
+  "id": "bfly-monarch",
+  "name": "Monarch, muted",
+  "category": "Moths & Bugs",
+  "file": "bfly-monarch.webp",
+  "thumb": "thumbs/bfly-monarch.webp",
+  "w": 360,
+  "h": 300
+ },
+ {
+  "id": "bfly-cabbage-white",
+  "name": "Cabbage white",
+  "category": "Moths & Bugs",
+  "file": "bfly-cabbage-white.webp",
+  "thumb": "thumbs/bfly-cabbage-white.webp",
+  "w": 360,
+  "h": 300
+ },
+ {
+  "id": "bfly-fritillary",
+  "name": "Fritillary",
+  "category": "Moths & Bugs",
+  "file": "bfly-fritillary.webp",
+  "thumb": "thumbs/bfly-fritillary.webp",
+  "w": 360,
+  "h": 300
+ },
+ {
+  "id": "bfly-arctic-blue",
+  "name": "Arctic blue",
+  "category": "Moths & Bugs",
+  "file": "bfly-arctic-blue.webp",
+  "thumb": "thumbs/bfly-arctic-blue.webp",
+  "w": 360,
+  "h": 300
+ },
+ {
+  "id": "honeybee-v",
+  "name": "Honeybee",
+  "category": "Moths & Bugs",
+  "file": "honeybee-v.webp",
+  "thumb": "thumbs/honeybee-v.webp",
+  "w": 300,
+  "h": 260
+ },
+ {
+  "id": "bumblebee-v",
+  "name": "Bumblebee",
+  "category": "Moths & Bugs",
+  "file": "bumblebee-v.webp",
+  "thumb": "thumbs/bumblebee-v.webp",
+  "w": 300,
+  "h": 260
+ },
+ {
+  "id": "dragonfly",
+  "name": "Dragonfly",
+  "category": "Moths & Bugs",
+  "file": "dragonfly.webp",
+  "thumb": "thumbs/dragonfly.webp",
+  "w": 400,
+  "h": 380
+ },
+ {
+  "id": "damselfly",
+  "name": "Damselfly",
+  "category": "Moths & Bugs",
+  "file": "damselfly.webp",
+  "thumb": "thumbs/damselfly.webp",
+  "w": 400,
+  "h": 300
+ },
+ {
+  "id": "ladybug",
+  "name": "Ladybug",
+  "category": "Moths & Bugs",
+  "file": "ladybug.webp",
+  "thumb": "thumbs/ladybug.webp",
+  "w": 260,
+  "h": 280
+ },
+ {
+  "id": "jewel-beetle",
+  "name": "Green beetle",
+  "category": "Moths & Bugs",
+  "file": "jewel-beetle.webp",
+  "thumb": "thumbs/jewel-beetle.webp",
+  "w": 260,
+  "h": 320
+ },
+ {
+  "id": "stag-beetle",
+  "name": "Stag beetle",
+  "category": "Moths & Bugs",
+  "file": "stag-beetle.webp",
+  "thumb": "thumbs/stag-beetle.webp",
+  "w": 280,
+  "h": 360
+ },
+ {
+  "id": "scallop-shell",
+  "name": "Scallop shell",
+  "category": "Summer",
+  "file": "scallop-shell.webp",
+  "thumb": "thumbs/scallop-shell.webp",
+  "w": 400,
+  "h": 360
+ },
+ {
+  "id": "snail-shell",
+  "name": "Snail shell",
+  "category": "Spring",
+  "file": "snail-shell.webp",
+  "thumb": "thumbs/snail-shell.webp",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "feather-barred",
+  "name": "Barred feather",
+  "category": "Accents",
+  "file": "feather-barred.webp",
+  "thumb": "thumbs/feather-barred.webp",
+  "w": 300,
+  "h": 440
+ },
+ {
+  "id": "feather-jay",
+  "name": "Blue jay feather",
+  "category": "Accents",
+  "file": "feather-jay.webp",
+  "thumb": "thumbs/feather-jay.webp",
+  "w": 300,
+  "h": 440
+ },
+ {
+  "id": "eggs-v",
+  "name": "Speckled eggs",
+  "category": "Spring",
+  "file": "eggs-v.webp",
+  "thumb": "thumbs/eggs-v.webp",
+  "w": 360,
+  "h": 300
+ },
+ {
+  "id": "bird-chickadee",
+  "name": "Black-capped chickadee",
+  "category": "Birds",
+  "file": "bird-chickadee.webp",
+  "thumb": "thumbs/bird-chickadee.webp",
+  "w": 400,
+  "h": 340
+ },
+ {
+  "id": "bird-boreal-chickadee",
+  "name": "Boreal chickadee",
+  "category": "Birds",
+  "file": "bird-boreal-chickadee.webp",
+  "thumb": "thumbs/bird-boreal-chickadee.webp",
+  "w": 400,
+  "h": 340
+ },
+ {
+  "id": "bird-redpoll",
+  "name": "Common redpoll",
+  "category": "Birds",
+  "file": "bird-redpoll.webp",
+  "thumb": "thumbs/bird-redpoll.webp",
+  "w": 400,
+  "h": 340
+ },
+ {
+  "id": "bird-nuthatch",
+  "name": "Red-breasted nuthatch",
+  "category": "Birds",
+  "file": "bird-nuthatch.webp",
+  "thumb": "thumbs/bird-nuthatch.webp",
+  "w": 340,
+  "h": 420
+ },
+ {
+  "id": "bird-waxwing",
+  "name": "Bohemian waxwing",
+  "category": "Birds",
+  "file": "bird-waxwing.webp",
+  "thumb": "thumbs/bird-waxwing.webp",
+  "w": 400,
+  "h": 380
+ },
+ {
+  "id": "bird-pine-grosbeak",
+  "name": "Pine grosbeak",
+  "category": "Birds",
+  "file": "bird-pine-grosbeak.webp",
+  "thumb": "thumbs/bird-pine-grosbeak.webp",
+  "w": 420,
+  "h": 340
+ },
+ {
+  "id": "bird-canada-jay",
+  "name": "Canada jay",
+  "category": "Birds",
+  "file": "bird-canada-jay.webp",
+  "thumb": "thumbs/bird-canada-jay.webp",
+  "w": 440,
+  "h": 360
+ },
+ {
+  "id": "bird-junco",
+  "name": "Dark-eyed junco",
+  "category": "Birds",
+  "file": "bird-junco.webp",
+  "thumb": "thumbs/bird-junco.webp",
+  "w": 400,
+  "h": 300
+ },
+ {
+  "id": "bird-snow-bunting",
+  "name": "Snow bunting",
+  "category": "Birds",
+  "file": "bird-snow-bunting.webp",
+  "thumb": "thumbs/bird-snow-bunting.webp",
+  "w": 400,
+  "h": 300
+ },
+ {
+  "id": "bird-ptarmigan",
+  "name": "Willow ptarmigan in winter",
+  "category": "Birds",
+  "file": "bird-ptarmigan.webp",
+  "thumb": "thumbs/bird-ptarmigan.webp",
+  "w": 420,
+  "h": 360
+ },
+ {
+  "id": "bird-robin",
+  "name": "American robin",
+  "category": "Birds",
+  "file": "bird-robin.webp",
+  "thumb": "thumbs/bird-robin.webp",
+  "w": 400,
+  "h": 360
+ },
+ {
+  "id": "bird-magpie",
+  "name": "Black-billed magpie",
+  "category": "Birds",
+  "file": "bird-magpie.webp",
+  "thumb": "thumbs/bird-magpie.webp",
+  "w": 480,
+  "h": 340
+ },
+ {
+  "id": "bird-downy",
+  "name": "Downy woodpecker",
+  "category": "Birds",
+  "file": "bird-downy.webp",
+  "thumb": "thumbs/bird-downy.webp",
+  "w": 340,
+  "h": 420
+ },
+ {
+  "id": "bird-raven",
+  "name": "Common raven",
+  "category": "Birds",
+  "file": "bird-raven.webp",
+  "thumb": "thumbs/bird-raven.webp",
+  "w": 460,
+  "h": 380
+ },
+ {
+  "id": "bird-boreal-owl",
+  "name": "Boreal owl",
+  "category": "Birds",
+  "file": "bird-boreal-owl.webp",
+  "thumb": "thumbs/bird-boreal-owl.webp",
+  "w": 360,
+  "h": 400
+ },
+ {
+  "id": "feather-study",
+  "name": "Feather study",
+  "category": "Birds",
+  "file": "feather-study.webp",
+  "thumb": "thumbs/feather-study.webp",
+  "w": 400,
+  "h": 380
+ },
+ {
+  "id": "spruce-cone",
+  "name": "Spruce cone study",
+  "category": "Botanical",
+  "file": "spruce-cone.webp",
+  "thumb": "thumbs/spruce-cone.webp",
+  "w": 340,
+  "h": 420
+ },
+ {
+  "id": "alder-cones",
+  "name": "Alder cones and catkins",
+  "category": "Fall",
+  "file": "alder-cones.webp",
+  "thumb": "thumbs/alder-cones.webp",
+  "w": 400,
+  "h": 300
+ },
+ {
+  "id": "birch-bark",
+  "name": "Birch bark",
+  "category": "Botanical",
+  "file": "birch-bark.webp",
+  "thumb": "thumbs/birch-bark.webp",
+  "w": 400,
+  "h": 300
+ },
+ {
+  "id": "wild-geranium",
+  "name": "Wild geranium",
+  "category": "Summer",
+  "file": "wild-geranium.webp",
+  "thumb": "thumbs/wild-geranium.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "bog-cranberry",
+  "name": "Bog cranberry",
+  "category": "Fall",
+  "file": "bog-cranberry.webp",
+  "thumb": "thumbs/bog-cranberry.webp",
+  "w": 400,
+  "h": 280
+ },
+ {
+  "id": "crowberry",
+  "name": "Crowberry",
+  "category": "Fall",
+  "file": "crowberry.webp",
+  "thumb": "thumbs/crowberry.webp",
+  "w": 380,
+  "h": 300
+ },
+ {
+  "id": "wild-chives",
+  "name": "Wild chives",
+  "category": "Summer",
+  "file": "wild-chives.webp",
+  "thumb": "thumbs/wild-chives.webp",
+  "w": 320,
+  "h": 480
+ },
+ {
+  "id": "bluebells",
+  "name": "Chiming bells",
+  "category": "Summer",
+  "file": "bluebells.webp",
+  "thumb": "thumbs/bluebells.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "shooting-star",
+  "name": "Shooting star",
+  "category": "Spring",
+  "file": "shooting-star.webp",
+  "thumb": "thumbs/shooting-star.webp",
+  "w": 360,
+  "h": 480
+ },
+ {
+  "id": "twinflower",
+  "name": "Twinflower",
+  "category": "Summer",
+  "file": "twinflower.webp",
+  "thumb": "thumbs/twinflower.webp",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "pasqueflower",
+  "name": "Pasqueflower",
+  "category": "Spring",
+  "file": "pasqueflower.webp",
+  "thumb": "thumbs/pasqueflower.webp",
+  "w": 400,
+  "h": 460
+ },
+ {
+  "id": "jacobs-ladder",
+  "name": "Jacob's ladder",
+  "category": "Summer",
+  "file": "jacobs-ladder.webp",
+  "thumb": "thumbs/jacobs-ladder.webp",
+  "w": 400,
+  "h": 480
+ },
+ {
+  "id": "horsetail",
+  "name": "Horsetail",
+  "category": "Botanical",
+  "file": "horsetail.webp",
+  "thumb": "thumbs/horsetail.webp",
+  "w": 320,
+  "h": 480
+ },
+ {
+  "id": "reindeer-lichen",
+  "name": "Reindeer lichen",
+  "category": "Botanical",
+  "file": "reindeer-lichen.webp",
+  "thumb": "thumbs/reindeer-lichen.webp",
+  "w": 400,
+  "h": 340
+ },
+ {
+  "id": "lichen-twig",
+  "name": "Lichens on a twig",
+  "category": "Botanical",
+  "file": "lichen-twig.webp",
+  "thumb": "thumbs/lichen-twig.webp",
+  "w": 400,
+  "h": 320
+ },
+ {
+  "id": "seed-study",
+  "name": "Seeds and pods",
+  "category": "Botanical",
+  "file": "seed-study.webp",
+  "thumb": "thumbs/seed-study.webp",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "milkweed-pod",
+  "name": "Milkweed pod",
+  "category": "Fall",
+  "file": "milkweed-pod.webp",
+  "thumb": "thumbs/milkweed-pod.webp",
+  "w": 400,
+  "h": 460
+ },
+ {
+  "id": "apple-blossom",
+  "name": "Apple blossom",
+  "category": "Spring",
+  "file": "apple-blossom.webp",
+  "thumb": "thumbs/apple-blossom.webp",
+  "w": 400,
+  "h": 340
+ },
+ {
+  "id": "cherry-blossom",
+  "name": "Cherry blossom",
+  "category": "Spring",
+  "file": "cherry-blossom.webp",
+  "thumb": "thumbs/cherry-blossom.webp",
+  "w": 400,
+  "h": 340
+ },
+ {
+  "id": "lilac",
+  "name": "Lilac",
+  "category": "Spring",
+  "file": "lilac.webp",
+  "thumb": "thumbs/lilac.webp",
+  "w": 360,
+  "h": 480
+ },
+ {
+  "id": "sweet-pea",
+  "name": "Sweet pea",
+  "category": "Summer",
+  "file": "sweet-pea.webp",
+  "thumb": "thumbs/sweet-pea.webp",
+  "w": 400,
+  "h": 440
+ },
+ {
+  "id": "strawberry-plant",
+  "name": "Wild strawberry",
+  "category": "Summer",
+  "file": "strawberry-plant.webp",
+  "thumb": "thumbs/strawberry-plant.webp",
+  "w": 400,
+  "h": 420
+ },
+ {
+  "id": "raspberry-cane",
+  "name": "Raspberry cane",
+  "category": "Summer",
+  "file": "raspberry-cane.webp",
+  "thumb": "thumbs/raspberry-cane.webp",
+  "w": 400,
+  "h": 440
+ },
+ {
+  "id": "blueberry-fall",
+  "name": "Blueberry in fall color",
+  "category": "Fall",
+  "file": "blueberry-fall.webp",
+  "thumb": "thumbs/blueberry-fall.webp",
+  "w": 400,
+  "h": 340
+ },
+ {
+  "id": "dwarf-birch",
+  "name": "Dwarf birch, autumn",
+  "category": "Fall",
+  "file": "dwarf-birch.webp",
+  "thumb": "thumbs/dwarf-birch.webp",
+  "w": 400,
+  "h": 300
+ },
+ {
+  "id": "gourds",
+  "name": "Gourds",
+  "category": "Fall",
+  "file": "gourds.webp",
+  "thumb": "thumbs/gourds.webp",
+  "w": 420,
+  "h": 310
+ },
+ {
+  "id": "indian-corn",
+  "name": "Flint corn",
+  "category": "Fall",
+  "file": "indian-corn.webp",
+  "thumb": "thumbs/indian-corn.webp",
+  "w": 400,
+  "h": 460
+ },
+ {
+  "id": "pear-apple",
+  "name": "Pear and apple",
+  "category": "Fall",
+  "file": "pear-apple.webp",
+  "thumb": "thumbs/pear-apple.webp",
+  "w": 400,
+  "h": 300
+ },
+ {
+  "id": "shaggy-mane",
+  "name": "Shaggy manes",
+  "category": "Fall",
+  "file": "shaggy-mane.webp",
+  "thumb": "thumbs/shaggy-mane.webp",
+  "w": 340,
+  "h": 470
+ },
+ {
+  "id": "puffballs",
+  "name": "Puffballs",
+  "category": "Fall",
+  "file": "puffballs.webp",
+  "thumb": "thumbs/puffballs.webp",
+  "w": 400,
+  "h": 290
+ },
+ {
+  "id": "morels",
+  "name": "Morels",
+  "category": "Spring",
+  "file": "morels.webp",
+  "thumb": "thumbs/morels.webp",
+  "w": 360,
+  "h": 420
+ },
+ {
+  "id": "fiddleheads",
+  "name": "Fiddleheads",
+  "category": "Spring",
+  "file": "fiddleheads.webp",
+  "thumb": "thumbs/fiddleheads.webp",
+  "w": 360,
+  "h": 450
+ },
+ {
+  "id": "clover-blossom",
+  "name": "Red clover",
+  "category": "Summer",
+  "file": "clover-blossom.webp",
+  "thumb": "thumbs/clover-blossom.webp",
+  "w": 360,
+  "h": 470
+ },
+ {
+  "id": "wood-sorrel",
+  "name": "Shamrock (wood sorrel)",
+  "category": "Spring",
+  "file": "wood-sorrel.webp",
+  "thumb": "thumbs/wood-sorrel.webp",
+  "w": 340,
+  "h": 390
+ },
+ {
+  "id": "cotton-grass",
+  "name": "Cotton grass",
+  "category": "Summer",
+  "file": "cotton-grass.webp",
+  "thumb": "thumbs/cotton-grass.webp",
+  "w": 340,
+  "h": 480
+ },
+ {
+  "id": "monkshood",
+  "name": "Monkshood",
+  "category": "Summer",
+  "file": "monkshood.webp",
+  "thumb": "thumbs/monkshood.webp",
+  "w": 340,
+  "h": 480
+ },
+ {
+  "id": "snowy-bough",
+  "name": "Snowy spruce bough",
+  "category": "Winter",
+  "file": "snowy-bough.webp",
+  "thumb": "thumbs/snowy-bough.webp",
+  "w": 420,
+  "h": 300
+ },
+ {
+  "id": "evergreen-wreath",
+  "name": "Evergreen wreath",
+  "category": "Holidays",
+  "file": "evergreen-wreath.webp",
+  "thumb": "thumbs/evergreen-wreath.webp",
+  "w": 400,
+  "h": 420
+ },
+ {
+  "id": "candle-holly",
+  "name": "Candle and holly",
+  "category": "Holidays",
+  "file": "candle-holly.webp",
+  "thumb": "thumbs/candle-holly.webp",
+  "w": 320,
+  "h": 380
+ },
+ {
+  "id": "orange-spice",
+  "name": "Orange, cinnamon and anise",
+  "category": "Holidays",
+  "file": "orange-spice.webp",
+  "thumb": "thumbs/orange-spice.webp",
+  "w": 400,
+  "h": 290
+ },
+ {
+  "id": "spruce-garland",
+  "name": "Spruce garland",
+  "category": "Holidays",
+  "file": "spruce-garland.webp",
+  "thumb": "thumbs/spruce-garland.webp",
+  "w": 600,
+  "h": 180
+ },
+ {
+  "id": "aurora",
+  "name": "Northern lights",
+  "category": "Winter",
+  "file": "aurora.webp",
+  "thumb": "thumbs/aurora.webp",
+  "w": 500,
+  "h": 280
+ },
+ {
+  "id": "animal-tracks",
+  "name": "Tracks in snow",
+  "category": "Winter",
+  "file": "animal-tracks.webp",
+  "thumb": "thumbs/animal-tracks.webp",
+  "w": 420,
+  "h": 280
+ },
+ {
+  "id": "pressed-heart",
+  "name": "Pressed-leaf heart",
+  "category": "Spring",
+  "file": "pressed-heart.webp",
+  "thumb": "thumbs/pressed-heart.webp",
+  "w": 320,
+  "h": 290
+ },
+ {
+  "id": "nest-eggs",
+  "name": "Nest with eggs",
+  "category": "Birds",
+  "file": "nest-eggs.webp",
+  "thumb": "thumbs/nest-eggs.webp",
+  "w": 400,
+  "h": 320
+ },
+ {
+  "id": "egg-study",
+  "name": "Wild bird eggs",
+  "category": "Spring",
+  "file": "egg-study.webp",
+  "thumb": "thumbs/egg-study.webp",
+  "w": 480,
+  "h": 220
+ },
+ {
+  "id": "snowshoe-hare",
+  "name": "Snowshoe hare",
+  "category": "Winter",
+  "file": "snowshoe-hare.webp",
+  "thumb": "thumbs/snowshoe-hare.webp",
+  "w": 400,
+  "h": 320
+ },
+ {
+  "id": "red-fox",
+  "name": "Red fox, asleep",
+  "category": "Winter",
+  "file": "red-fox.webp",
+  "thumb": "thumbs/red-fox.webp",
+  "w": 420,
+  "h": 300
+ },
+ {
+  "id": "red-squirrel",
+  "name": "Red squirrel with a cone",
+  "category": "Fall",
+  "file": "red-squirrel.webp",
+  "thumb": "thumbs/red-squirrel.webp",
+  "w": 380,
+  "h": 400
+ },
+ {
+  "id": "wood-frog",
+  "name": "Wood frog",
+  "category": "Summer",
+  "file": "wood-frog.webp",
+  "thumb": "thumbs/wood-frog.webp",
+  "w": 400,
+  "h": 280
+ },
+ {
+  "id": "garden-snail",
+  "name": "Garden snail",
+  "category": "Summer",
+  "file": "garden-snail.webp",
+  "thumb": "thumbs/garden-snail.webp",
+  "w": 400,
+  "h": 280
+ },
+ {
+  "id": "caterpillar-leaf",
+  "name": "Woolly bear on a leaf",
+  "category": "Moths & Bugs",
+  "file": "caterpillar-leaf.webp",
+  "thumb": "thumbs/caterpillar-leaf.webp",
+  "w": 420,
+  "h": 300
+ },
+ {
+  "id": "moose-antler",
+  "name": "Moose antler shed",
+  "category": "Fall",
+  "file": "moose-antler.webp",
+  "thumb": "thumbs/moose-antler.webp",
+  "w": 460,
+  "h": 290
+ },
+ {
+  "id": "teacup-sprig",
+  "name": "Teacup",
+  "category": "Accents",
+  "file": "teacup-sprig.webp",
+  "thumb": "thumbs/teacup-sprig.webp",
+  "w": 380,
+  "h": 290
+ },
+ {
+  "id": "bee-on-clover",
+  "name": "Honeybee on clover",
+  "category": "Summer",
+  "file": "bee-on-clover.webp",
+  "thumb": "thumbs/bee-on-clover.webp",
+  "w": 380,
+  "h": 440
+ },
+ {
+  "id": "dragonfly-cattail",
+  "name": "Dragonfly on a cattail",
+  "category": "Summer",
+  "file": "dragonfly-cattail.webp",
+  "thumb": "thumbs/dragonfly-cattail.webp",
+  "w": 340,
+  "h": 460
+ },
+ {
+  "id": "beetle-study",
+  "name": "Beetle study",
+  "category": "Moths & Bugs",
+  "file": "beetle-study.webp",
+  "thumb": "thumbs/beetle-study.webp",
+  "w": 400,
+  "h": 380
+ }
+]

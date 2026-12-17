@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/stickers-svg/
+android/build/
+android/release.jks
+android/keystore.properties
+*.jks
+*.keystore
+*.apk
